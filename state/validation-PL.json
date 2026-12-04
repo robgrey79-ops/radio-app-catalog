@@ -98,6 +98,7 @@
 "193.47.151.4": "",
 "194.181.177.253": "AS199648",
 "194.24.244.11": "",
+"194.29.137.152": "",
 "194.9.62.212": "",
 "194.92.50.41": "",
 "195.150.20.242": "AS8323",
@@ -1101,6 +1102,13 @@
 "reason": "unsupported_format",
 "w": null
 },
+"https://gfx.zloteprzeboje.pl/extension/zloteprzeboje/design/standard/images/favicon/apple-touch-icon.png": {
+"format": "png",
+"h": 180,
+"lastCheck": "2026-12-04",
+"ok": true,
+"w": 180
+},
 "https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png": {
 "lastCheck": "2026-12-04",
 "ok": false,
@@ -1154,6 +1162,13 @@
 "lastCheck": "2026-12-04",
 "ok": true,
 "w": 936
+},
+"https://i.imgur.com/HiAUnf7.jpeg": {
+"format": "jpeg",
+"h": 1200,
+"lastCheck": "2026-12-04",
+"ok": true,
+"w": 2400
 },
 "https://i.imgur.com/jZD19Ir.jpg": {
 "format": "jpeg",
@@ -1596,6 +1611,14 @@
 "ok": true,
 "w": 284
 },
+"https://radioaktywne.pl/static/images/ra-logo-944655137c440bef47425eb3f70d503a.svg": {
+"format": "svg",
+"h": null,
+"lastCheck": "2026-12-04",
+"ok": false,
+"reason": "unsupported_format",
+"w": null
+},
 "https://radioandrychow.pl/logo.jpg": {
 "format": "jpeg",
 "h": 70,
@@ -1769,6 +1792,13 @@
 "lastCheck": "2026-12-04",
 "ok": true,
 "w": 4200
+},
+"https://radiokampus.fm/logo192.png": {
+"format": "png",
+"h": 180,
+"lastCheck": "2026-12-04",
+"ok": true,
+"w": 180
 },
 "https://radiokapital.pl/static/favicons/ms-icon-150x150.png": {
 "format": "png",
@@ -2556,6 +2586,13 @@
 "lastCheck": "2026-12-04",
 "ok": true,
 "w": 1199
+},
+"https://www.radioplus.pl/apple-touch-icon.png": {
+"format": "png",
+"h": 180,
+"lastCheck": "2026-12-04",
+"ok": true,
+"w": 180
 },
 "https://www.radioplus.pl/favicon.ico": {
 "format": "ico",
@@ -12770,6 +12807,23 @@
 "status": "ok",
 "titles": true
 },
+"https://listen.radioaktywne.pl/ramp3": {
+"bitrate": 256,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://listen.radioaktywne.pl/ramp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-04",
+"lastOk": "2026-12-04",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://listen.radioking.com/radio/175279/stream/216784": {
 "bitrate": 128,
 "channels": 2,
@@ -16046,6 +16100,13 @@
 "titles": true
 },
 "https://s3.slotex.pl:7052/": {
+"error": "s3.slotex.pl",
+"failures": 1,
+"lastCheck": "2026-12-04",
+"lastOk": null,
+"status": "connect_timeout"
+},
+"https://s3.slotex.pl:7052/stream/;": {
 "error": "s3.slotex.pl",
 "failures": 1,
 "lastCheck": "2026-12-04",
