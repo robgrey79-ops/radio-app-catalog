@@ -1,1 +1,37 @@
-{"schema":1,"generatedAt":null,"catalogs":[],"revocations":{"stations":[],"logos":[]},"sources":[],"note":"bootstrap placeholder"}
+{
+ "schema": 1,
+ "generatedAt": "2026-12-04T15:02:54Z",
+ "catalogs": [
+  {
+   "country": "PL",
+   "path": "catalog-pl-v1.json.gz",
+   "version": "3e94cf63638b7226",
+   "sha256": "e80b4ee80053975dc8d6493723906f17c5fbc5ff370995fe548389c7bcdf09e1",
+   "bytes": 71245,
+   "stations": 798
+  }
+ ],
+ "revocations": {
+  "stations": [],
+  "logos": []
+ },
+ "sources": [
+  {
+   "id": "radio-browser",
+   "name": "Radio Browser",
+   "url": "https://www.radio-browser.info",
+   "license": "Public domain (station metadata: names, tags, stream links, homepage links, language, country, state). Stream content, favicons and homepages are property of the radio stations.",
+   "licenseEvidence": "https://gitlab.com/radiobrowser/radiobrowser-web-angular/-/blob/main/src/assets/i18n/en.json (main.whatIs.license, main.whatIs.publicDomain, add.intro); verified 2026-12-04"
+  },
+  {
+   "id": "broadcaster",
+   "name": "Official broadcaster playlists and streams",
+   "license": "Links to publicly available streams published by the broadcasters; content, names and logos are property of the broadcasters. No token-protected, premium or proxied streams are included."
+  },
+  {
+   "id": "curation",
+   "name": "Project curation and validation",
+   "license": "Project data (corrections, grouping, categories, stream validation results)."
+  }
+ ]
+}
