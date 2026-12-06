@@ -122,6 +122,7 @@
 "195.211.1.131": "AS30838",
 "195.231.61.28": "",
 "195.245.217.123": "",
+"195.245.217.131": "",
 "195.245.217.132": "",
 "195.245.217.133": "",
 "195.245.217.134": "AS25523",
@@ -7111,8 +7112,8 @@
 },
 "http://radio.fsspx.pl:8000/radio.mp3": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "silent"
 },
@@ -8121,8 +8122,8 @@
 },
 "http://s1.slotex.pl:7298/;": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "silent"
 },
@@ -8927,8 +8928,8 @@
 },
 "http://sluchaj.radiojutrzenka.waw.pl:12854/test": {
 "error": "http://sluchaj.radiojutrzenka.waw.pl:12854/test",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_404"
 },
@@ -9920,8 +9921,8 @@
 },
 "http://stream3.nadaje.com:9024/listen.pls?sid=1": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "silent"
 },
@@ -10198,11 +10199,11 @@
 "titles": false
 },
 "http://stream3.polskieradio.pl:8954/;.mp3": {
-"error": "decoded 0.0s",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"error": "http://stream3.polskieradio.pl:8954/;.mp3",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
-"status": "decode_failed"
+"status": "http_401"
 },
 "http://stream3.polskieradio.pl:8956/;": {
 "bitrate": 193,
@@ -10291,8 +10292,8 @@
 },
 "http://stream4.nadaje.com:11846/;.m3u": {
 "error": "http://stream4.nadaje.com:11846/;.m3u",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_404"
 },
@@ -10349,8 +10350,8 @@
 },
 "http://stream4.nadaje.com:13770/": {
 "error": "http://stream4.nadaje.com:13770/",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_404"
 },
@@ -10832,8 +10833,8 @@
 },
 "http://www.proradio.pl/listen.pls": {
 "error": "http://proradio.pl/listen.pls",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_404"
 },
@@ -11417,15 +11418,15 @@
 },
 "https://ams-pioneer02.dedicateware.com:2655/stream": {
 "error": "[Errno 111] Connection refused",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_error"
 },
 "https://an.cdn.eurozet.pl/ant-web.mp3": {
-"error": "https://an06.cdn.eurozet.pl/ant-web.mp3?redirected=06",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"error": "https://an05.cdn.eurozet.pl/ant-web.mp3?redirected=05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_404"
 },
@@ -11771,15 +11772,15 @@
 },
 "https://c16.radioboss.fm/stream/14": {
 "error": "https://c16.radioboss.fm/stream/14",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_403"
 },
 "https://c16.radioboss.fm:18014/stream": {
 "error": "https://c16.radioboss.fm:18014/stream",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_403"
 },
@@ -12091,22 +12092,22 @@
 },
 "https://fire.doscast.com/8084/stream": {
 "error": "https://fire.doscast.com/8084/stream",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "not_audio_html"
 },
 "https://fire.doscast.com:8084/stream": {
 "error": "https://fire.doscast.com:8084/stream",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_401"
 },
 "https://free.rcast.net/62853": {
 "error": "https://free.rcast.net/62853",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -13404,8 +13405,8 @@
 },
 "https://pc.costa-server.info.pl:11020/listen/costas_ambient_radio/radio.mp3": {
 "error": "[Errno 111] Connection refused",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_error"
 },
@@ -13853,15 +13854,15 @@
 },
 "https://radio.hardbanrecordslab.online/listen/skomrakus_radio/radio.mp3": {
 "error": "radio.hardbanrecordslab.online",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://radio.hszyr.space/": {
-"error": "decoded 1.67s",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"error": "decoded 1.95s",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "decode_failed"
 },
@@ -15805,8 +15806,8 @@
 },
 "https://s3.slotex.pl/shoutcast/7016/stream": {
 "error": "https://s3.slotex.pl:7016/stream/1/",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_401"
 },
@@ -16101,15 +16102,15 @@
 },
 "https://s3.slotex.pl:7052/": {
 "error": "s3.slotex.pl",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://s3.slotex.pl:7052/stream/;": {
 "error": "s3.slotex.pl",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_timeout"
 },
@@ -16523,15 +16524,15 @@
 },
 "https://s37.radiolize.com/radio/8030/radio.mp3": {
 "error": "https://s37.radiolize.com/radio/8030/radio.mp3",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_502"
 },
 "https://s4.awiro.xyz/stream": {
 "error": "https://s4.awiro.xyz/stream",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "http_403"
 },
@@ -16707,10 +16708,10 @@
 },
 "https://smartstream.myautodj.com:8092/stream": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
-"status": "bad_status_line"
+"status": "silent"
 },
 "https://srv0.streamradiowy.eu/radioimpuls": {
 "bitrate": 128,
@@ -17054,8 +17055,8 @@
 },
 "https://stream.24dubstep.pl/public/dubstep/playlist.pls": {
 "error": "decoded 2.06s",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "decode_failed"
 },
@@ -17197,8 +17198,8 @@
 },
 "https://stream.orthodoxia.pl/stream192.mp3": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "silent"
 },
@@ -18172,11 +18173,21 @@
 "titles": false
 },
 "https://stream11.polskieradio.pl/pr1/pr1.sdp/playlist.m3u8": {
-"error": "[Errno 104] Connection reset by peer",
-"failures": 2,
-"lastCheck": "2026-12-05",
-"lastOk": null,
-"status": "tls"
+"bitrate": 195,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://stream11.polskieradio.pl/pr1/pr1.sdp/chunklist_w1052458949.m3u8",
+"hls": true,
+"https": true,
+"icy": false,
+"lastCheck": "2026-12-06",
+"lastOk": "2026-12-06",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
 },
 "https://stream12.hosterion.pl/stream/odzew": {
 "bitrate": 320,
@@ -18265,8 +18276,8 @@
 },
 "https://stream2.nadaje.com:11141/rdc": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
@@ -18323,8 +18334,8 @@
 },
 "https://stream20.hosterion.pl:7095/stream": {
 "error": "[Errno 111] Connection refused",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "connect_error"
 },
@@ -18364,43 +18375,43 @@
 },
 "https://stream4.nadaje.com:10122/rg-20kbps.aac": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
 "https://stream4.nadaje.com:10122/rzg-20kbps.aac": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
 "https://stream4.nadaje.com:11987/prs": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
 "https://stream4.nadaje.com:15275/live": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
 "https://stream4.nadaje.com:8579/poznan": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
 "https://stream6.nadaje.com:15293/radioradompl": {
 "error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-05",
+"failures": 3,
+"lastCheck": "2026-12-06",
 "lastOk": null,
 "status": "tls"
 },
@@ -19527,5 +19538,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-05"
+"updated": "2026-12-06"
 }
