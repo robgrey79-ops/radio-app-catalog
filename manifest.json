@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T14:40:37Z",
+ "generatedAt": "2026-12-09T16:57:33Z",
  "catalogs": [
   {
    "country": "PL",
    "path": "catalog-pl-v1.json.gz",
-   "version": "f05b588b6f9cc4a2",
-   "sha256": "8ec864a75d4d9e3f7f85a16c5152f3a38ff491ee987ef441da7f562716892396",
-   "bytes": 71659,
-   "stations": 797
+   "version": "5b711b9803ddcc7d",
+   "sha256": "07d1c19771361f4f8fb59ecfc7f70ce634453630c83f8d61aa11422c5c172def",
+   "bytes": 71934,
+   "stations": 799
   }
  ],
  "revocations": {
