@@ -112,6 +112,7 @@
 "192.173.31.58": "",
 "193.0.79.160": "",
 "193.0.98.66": "",
+"193.178.42.52": "AS50840",
 "193.47.151.3": "",
 "193.47.151.4": "",
 "194.181.177.253": "AS199648",
@@ -151,6 +152,7 @@
 "204.168.128.107": "AS24940",
 "207.90.193.244": "",
 "208.80.52.47": "AS13360",
+"208.80.54.42": "AS13360",
 "208.92.55.195": "AS13360",
 "212.109.136.70": "",
 "212.180.238.42": "AS9085",
@@ -318,6 +320,11 @@
 "95.217.216.122": ""
 },
 "logos": {
+"http://bcast.vigormultimedia.com:7000/sj_logo.png": {
+"lastCheck": "2026-12-11",
+"ok": false,
+"reason": "not_https"
+},
 "http://bcast.vigormultimedia.com:7000/sjcompl_192_192_nie_kasowac.png": {
 "lastCheck": "2026-12-07",
 "ok": false,
@@ -699,6 +706,22 @@
 "lastCheck": "2026-12-07",
 "ok": true,
 "w": 120
+},
+"https://cdn.onlineradiobox.com/img/l/1/161931.v1.png": {
+"format": "jpeg",
+"h": 85,
+"lastCheck": "2026-12-11",
+"ok": false,
+"reason": "too_small",
+"w": 160
+},
+"https://cdn.onlineradiobox.com/img/l/2/148652.v4.png": {
+"format": "png",
+"h": 85,
+"lastCheck": "2026-12-11",
+"ok": false,
+"reason": "too_small",
+"w": 160
 },
 "https://cdn.onlineradiobox.com/img/l/4/1784.v4.png": {
 "format": "jpeg",
@@ -1834,6 +1857,13 @@
 "ok": true,
 "w": 150
 },
+"https://radiokarkonosze2000.pythonanywhere.com/static/images/logork2000.png": {
+"format": "png",
+"h": 608,
+"lastCheck": "2026-12-11",
+"ok": true,
+"w": 1625
+},
 "https://radiokaszebe.pl/wp-content/uploads/2022/12/cropped-favicon-32x32.jpg": {
 "lastCheck": "2026-12-07",
 "ok": false,
@@ -2448,6 +2478,14 @@
 "ok": true,
 "w": 180
 },
+"https://www.myaistation.live/assets/favicon.png": {
+"format": "png",
+"h": 64,
+"lastCheck": "2026-12-11",
+"ok": false,
+"reason": "too_small",
+"w": 64
+},
 "https://www.planetafm.pl/wp-content/uploads/2018/08/planeta-ikona.png": {
 "format": "png",
 "h": 109,
@@ -2872,23 +2910,6 @@
 "lastCheck": "2026-12-07",
 "lastOk": "2026-12-07",
 "network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"http://14833.live.streamtheworld.com/SAM02AAC364_SC": {
-"bitrate": 64,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "http://14833.live.streamtheworld.com/SAM02AAC364_SC",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-07",
-"lastOk": "2026-12-07",
-"network": "AS13360",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -4113,6 +4134,23 @@
 "lastCheck": "2026-12-07",
 "lastOk": "2026-12-07",
 "network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"http://29327.live.streamtheworld.com/SAM02AAC364_SC": {
+"bitrate": 64,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "http://29327.live.streamtheworld.com/SAM02AAC364_SC",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": "AS13360",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -11192,6 +11230,23 @@
 "status": "ok",
 "titles": true
 },
+"http://zet-net-01.cdn.eurozet.pl:8400/": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://zt06.cdn.eurozet.pl/zet-old.mp3?redirected=06",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "http://zetkid-01.cdn.eurozet.pl:8434/listen.pls": {
 "bitrate": 128,
 "channels": 2,
@@ -11527,6 +11582,23 @@
 "lastCheck": "2026-12-07",
 "lastOk": "2026-12-07",
 "network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://azura.radiomirage.net/listen/radiomirage/radio.mp3": {
+"bitrate": 320,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://azura.radiomirage.net/listen/radiomirage/radio.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": "AS50840",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -11934,6 +12006,23 @@
 "icy": true,
 "lastCheck": "2026-12-07",
 "lastOk": "2026-12-07",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://eu8.fastcast4u.com/proxy/radiodj2000pl/stream": {
+"bitrate": 96,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://eu8.fastcast4u.com/proxy/radiodj2000pl/stream",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
@@ -13674,6 +13763,23 @@
 "status": "ok",
 "titles": true
 },
+"https://radio.castpol.pl:8340/radio.mp3": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.castpol.pl:8340/radio.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://radio.centrum.fm/live": {
 "bitrate": 192,
 "channels": 2,
@@ -14589,6 +14695,23 @@
 "status": "ok",
 "titles": true
 },
+"https://rs103-krk.rmfstream.pl/rmf_20s": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://rs103-krk.rmfstream.pl/rmf_20s",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": "AS16138",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://rs201-krk-cyfronet.rmfstream.pl/HARDHEAVY?listenerid=22faa5bd029362874d207dd68f5e4954&awparams=companionAds%3Atrue&aw_0_1st.version=1.1.4%3Ahtml5&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.skey=1649088434&aw_0_req.gdpr=false&aw_0_req.userConsentV2=CPW7rKhPW7rKhFKACAPLCHCgAAAAAEPAAB5YAAARTAJMNS8gC7EscGRaNKoUQIwrCQqgUAFFAMLREYAODgp2VgEuoAWACAVARgRAgxBRgwCAAQCAJCIgJACwQCIAiAAAAgARgIQAETAILACwMAgAFANCxACgAECQgyOCo5TAgIkWiglsrEEoK9hTCAMssAKBRGRUACJAgAWBkJCwcxwBICXCyQJMELxACMAA.YAAAD4AAAAAA&aw_0_1st.playerid=RMF_Player_JS_P&aw_0_1st.rmf_disable_preroll=true": {
 "bitrate": 64,
 "channels": 2,
@@ -15099,6 +15222,23 @@
 "status": "ok",
 "titles": true
 },
+"https://s1.slotex.pl/shoutcast/7424/stream?sid=1": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://s1.slotex.pl:7424/stream/1/?sid=1",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://s1.slotex.pl/shoutcast/7432/listen.xtl?sid=1/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -15496,23 +15636,6 @@
 "codec": "mp3",
 "failures": 0,
 "finalUrl": "https://s1.slotex.pl:7212/stream",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-07",
-"lastOk": "2026-12-07",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"https://s1.slotex.pl:7424/stream/1/?sid=1": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://s1.slotex.pl:7424/stream/1/?sid=1",
 "hls": false,
 "https": true,
 "icy": true,
@@ -16452,6 +16575,40 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
+},
+"https://sc.cyberstacja.pl/listen/cyberstacja/radio.m4a": {
+"bitrate": 65,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://sc.cyberstacja.pl/listen/cyberstacja/radio.m4a",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://sc.cyberstacja.pl/listen/cyberstacja/radio.opus": {
+"bitrate": 7,
+"channels": 2,
+"codec": "opus",
+"failures": 0,
+"finalUrl": "https://sc.cyberstacja.pl/listen/cyberstacja/radio.opus",
+"hls": false,
+"https": true,
+"icy": false,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
 },
 "https://sc.cyberstacja.pl:8000/radio.mp3": {
 "bitrate": 192,
@@ -17645,6 +17802,40 @@
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://stream.rcs.revma.com/s4exa6c6y33vv": {
+"bitrate": 96,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://n04-us1.rcs.revma.com/s4exa6c6y33vv?rj-ttl=5&rj-tok=AAABomauMR0AfTlD7Zw9AVTHZA",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": true
+},
+"https://stream.rcs.revma.com/v4d29stdpbpwv": {
+"bitrate": 96,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://n02-us1.rcs.revma.com/v4d29stdpbpwv?rj-ttl=5&rj-tok=AAABomauLSsAp28GpcoU1TjHpA",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-11",
+"lastOk": "2026-12-11",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 48000,
 "status": "ok",
 "titles": true
 },
@@ -19332,5 +19523,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-10"
+"updated": "2026-12-11"
 }
