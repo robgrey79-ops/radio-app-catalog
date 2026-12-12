@@ -1,9 +1,9 @@
-stations: 801
-  with >1 source: 119
-  with sources in >1 network: 46
+stations: 819
+  with >1 source: 118
+  with sources in >1 network: 45
   with logo: 220
-  primary source https: 420
-  with category: 473
-  with region: 383
-pipeline: drafts=813, dropped_blocklist=10, dropped_ephemeral_url=2, dropped_no_working_source=12, rb_entries=1015
-validation: ok=11
+  primary source https: 437
+  with category: 485
+  with region: 390
+pipeline: drafts=831, dropped_blocklist=10, dropped_ephemeral_url=2, dropped_no_working_source=12, rb_entries=1033
+validation: ok=21
