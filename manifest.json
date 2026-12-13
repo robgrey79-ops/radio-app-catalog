@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T18:29:16Z",
+ "generatedAt": "2026-12-13T15:16:02Z",
  "catalogs": [
   {
    "country": "PL",
    "path": "catalog-pl-v1.json.gz",
-   "version": "fc9017748f116423",
-   "sha256": "a76904614d82224c47e0c59fce8c521440ebb1d5fb1a71a5d0593d699bdafa84",
-   "bytes": 73163,
+   "version": "689b01a39bd14b3e",
+   "sha256": "0f61caa4080ce7bd54b9594dbcbabf493eb8495437139a24d8ecdcc6b8401e70",
+   "bytes": 73903,
    "stations": 819
   }
  ],
