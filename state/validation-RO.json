@@ -25,6 +25,7 @@
 "135.181.213.240": "",
 "135.181.229.234": "",
 "135.181.61.254": "",
+"135.181.70.70": "AS24940",
 "135.181.76.149": "AS24940",
 "136.255.208.182": "AS12302",
 "138.201.52.248": "",
@@ -1227,6 +1228,13 @@
 "lastCheck": "2026-12-13",
 "ok": true,
 "w": 300
+},
+"https://i.imgur.com/4ov03k3.png": {
+"format": "png",
+"h": 2000,
+"lastCheck": "2026-12-13",
+"ok": true,
+"w": 2000
 },
 "https://i.imgur.com/wkjIvJW.png": {
 "format": "png",
@@ -5785,6 +5793,23 @@
 "lastCheck": "2026-12-13",
 "lastOk": "2026-12-13",
 "network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"http://a13.asurahosting.com:7210/stream": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://a13.asurahosting.com:7210/stream",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-13",
+"lastOk": "2026-12-13",
+"network": "AS24940",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
