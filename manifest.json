@@ -1,29 +1,29 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T18:16:33Z",
+ "generatedAt": "2026-12-14T19:32:27Z",
  "catalogs": [
   {
    "country": "PL",
    "path": "catalog-pl-v1.json.gz",
-   "version": "1bef22ec05120e9a",
-   "sha256": "8049a89502f9ab7c04d645d7784b738bbdea8fdf8c2fb9beae93dcb13c98b4b0",
-   "bytes": 74296,
+   "version": "7b7328b252c91169",
+   "sha256": "1311cc13592e3f8d80024f6f53befd1c1d7d4daea213d1877fb763965c91b2ef",
+   "bytes": 74360,
    "stations": 822
   },
   {
    "country": "BG",
    "path": "catalog-bg-v1.json.gz",
-   "version": "81fb2070ce7defbc",
-   "sha256": "c01a49539d924cbbbb656b3581b751e68da31657c3e42d27ce7df8da24148311",
-   "bytes": 27313,
+   "version": "06ada334adcfe8f1",
+   "sha256": "01012f98e4044bc180292f858134b068cafc3a8003ef6407cf8fda9c5f76bfd9",
+   "bytes": 27296,
    "stations": 254
   },
   {
    "country": "RO",
    "path": "catalog-ro-v1.json.gz",
-   "version": "a2c39f63b37c966c",
-   "sha256": "6bdaf0d96b127e8bf28b8a71e39b7a3762d6899c05b04c3f5cd1006e42732206",
-   "bytes": 82569,
+   "version": "a46f157162b27893",
+   "sha256": "fb621b14aa5b3421a8e5f7dad33315cc78e2b3fea6b26b084d428771f96da1fd",
+   "bytes": 82761,
    "stations": 786
   }
  ],

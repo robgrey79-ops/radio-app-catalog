@@ -6,4 +6,4 @@ stations: 254
   with category: 173
   with region: 89
 pipeline: drafts=269, dropped_broken_name=9, dropped_no_working_source=15, rb_entries=380
-validation: decode_failed=4, header_timeout=2, http_401=1, http_403=3, http_404=1, http_503=3, ok=346, silent=1, tls_cert=11
+validation: 
