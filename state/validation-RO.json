@@ -71,6 +71,7 @@
 "168.119.225.255": "",
 "172.67.143.79": "AS13335",
 "172.67.147.252": "AS13335",
+"172.67.151.198": "AS13335",
 "172.67.174.17": "AS13335",
 "172.67.184.22": "AS13335",
 "172.67.203.111": "AS13335",
@@ -247,6 +248,7 @@
 "82.76.142.150": "AS8708",
 "82.76.16.223": "AS8708",
 "82.76.206.101": "AS8708",
+"82.76.219.237": "AS8708",
 "82.76.39.246": "",
 "82.76.40.76": "",
 "82.76.40.77": "",
@@ -2192,14 +2194,6 @@
 "ok": false,
 "reason": "unsupported_format",
 "w": null
-},
-"https://romanticfm.ro/img/favicon.png": {
-"format": "png",
-"h": 32,
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "too_small",
-"w": 32
 },
 "https://rve-oradea.ro/wp-content/uploads/2025/04/logo_rve1-1-1024x647.png": {
 "format": "png",
@@ -4731,8 +4725,8 @@
 },
 "http://142.132.213.6:8504/stream": {
 "error": "142.132.213.6",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
@@ -4925,8 +4919,8 @@
 },
 "http://5.2.208.222:8000/stream": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "silent"
 },
@@ -5015,17 +5009,17 @@
 "status": "ok",
 "titles": true
 },
-"http://81.196.25.70:8000/": {
+"http://81.196.25.70:8000/;": {
 "bitrate": 32,
 "channels": 2,
 "codec": "aac",
 "failures": 0,
-"finalUrl": "http://81.196.25.70:8000/",
+"finalUrl": "http://81.196.25.70:8000/;",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": "AS8708",
 "playlist": 0,
 "sampleRate": 48000,
@@ -5050,18 +5044,38 @@
 "titles": true
 },
 "http://82.76.219.237:8000/JoyFm": {
-"error": "82.76.219.237",
-"failures": 2,
-"lastCheck": "2026-12-14",
-"lastOk": null,
-"status": "connect_timeout"
+"bitrate": 96,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://82.76.219.237:8000/JoyFm",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS8708",
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
 },
 "http://82.76.219.237:8000/lugoj": {
-"error": "82.76.219.237",
-"failures": 2,
-"lastCheck": "2026-12-14",
-"lastOk": null,
-"status": "connect_timeout"
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://82.76.219.237:8000/lugoj",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS8708",
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
 },
 "http://82.77.249.68:8000/": {
 "bitrate": 128,
@@ -6359,18 +6373,17 @@
 "bitrate": 56,
 "channels": 2,
 "codec": "aac",
-"error": "http://dreamfm.dtech.ro:9220/dreamfm",
-"failures": 1,
+"failures": 0,
 "finalUrl": "http://dreamfm.dtech.ro:9220/dreamfm",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "http_404",
+"status": "ok",
 "titles": false
 },
 "http://dreamsiteradiocp2.com:8002/stream": {
@@ -7699,6 +7712,23 @@
 "status": "ok",
 "titles": true
 },
+"http://radio.sighet.xyz/listen/radio/radio.mp3": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.sighet.xyz/listen/radio/radio.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "http://radio.sonicpanel.ro:8046/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -7871,8 +7901,8 @@
 },
 "http://radiosud.ro/stream/": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "silent"
 },
@@ -8728,8 +8758,8 @@
 },
 "http://web.archive.org/web/20180110095018if_/http://mp3.radiopopular.ro:7777/;": {
 "error": "http://web.archive.org/web/20251213210420if_/http://mp3.radiopopular.ro:7777/index.html?sid=1",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -9243,6 +9273,23 @@
 "status": "ok",
 "titles": true
 },
+"https://asculta.radiofiladelfia.ro/filadelfia_64.aac": {
+"bitrate": 64,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://asculta.radiofiladelfia.ro/filadelfia_64.aac",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS9050",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://asculta.radiohitfm.net/8340/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -9605,12 +9652,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "",
-"failures": 1,
+"failures": 2,
 "finalUrl": "https://catedrala.arad1.ro:8443/catedrala",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
+"lastCheck": "2026-12-15",
 "lastOk": "2026-12-13",
 "network": null,
 "playlist": 0,
@@ -9860,18 +9907,17 @@
 "bitrate": 32,
 "channels": 2,
 "codec": "aac",
-"error": "no_data",
-"failures": 1,
-"finalUrl": "https://on.teatruradiofonic.com/secure/teatru?expires=1797182065&token=a4baab3ee726f1a3",
+"failures": 0,
+"finalUrl": "https://on.teatruradiofonic.com/secure/teatru?expires=1797377624&token=4afc0b4e44ab1e8f",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
-"network": null,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS13335",
 "playlist": 1,
 "sampleRate": 44100,
-"status": "decode_failed",
+"status": "ok",
 "titles": true
 },
 "https://codeberg.org/earthrockmill/radio_stations/raw/branch/main/tranceenergy.m3u": {
@@ -10507,18 +10553,17 @@
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
-"error": "free.rcast.net",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://free.rcast.net/246157",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": "AS13335",
 "playlist": 0,
 "sampleRate": 44100,
-"status": "header_timeout",
+"status": "ok",
 "titles": true
 },
 "https://free.rcast.net/400": {
@@ -10725,23 +10770,6 @@
 "status": "ok",
 "titles": true
 },
-"https://ivm.antenaplay.ro/liveaudio/radioromantic/playlist.m3u8": {
-"bitrate": 48,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "https://live4ro.antenaplay.ro/radioromantic/radioromantic-48000.m3u8",
-"hls": true,
-"https": true,
-"icy": false,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
 "https://jazzlive.radionoise.ro:9102/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -10829,8 +10857,8 @@
 },
 "https://listen.blacklotusmusic.life/stream/main": {
 "error": "https://listen.blacklotusmusic.life/stream/main",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_502"
 },
@@ -11484,18 +11512,17 @@
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
-"error": "https://live.laris.ro:8004/radiodada128.mp3",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://live.laris.ro:8004/radiodada128.mp3",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "http_404",
+"status": "ok",
 "titles": true
 },
 "https://live.magicfm.ro/magic.gold.hits": {
@@ -11585,8 +11612,8 @@
 },
 "https://live.nostalgicfm.ro:8040/aac": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -12223,18 +12250,17 @@
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
-"error": "decoded 0.0s",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://live.radioclasic.com/listen/radio_clasic_relax/live.mp3",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "decode_failed",
+"status": "ok",
 "titles": true
 },
 "https://live.radioclasic.com/listen/radio_clasic_rnb/live.mp3": {
@@ -12453,23 +12479,6 @@
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
 "network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"https://live.radiofiladelfia.ro/filadelfia_128.aac": {
-"bitrate": 128,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "https://live.radiofiladelfia.ro/filadelfia_128.aac",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS9050",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -12902,8 +12911,8 @@
 },
 "https://live.romanfm.ro:8000/;rfm": {
 "error": "https://live.romanfm.ro:8000/;rfm",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -12960,8 +12969,8 @@
 },
 "https://live.smartradio.ro:8443/live": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -13339,23 +13348,6 @@
 "status": "ok",
 "titles": true
 },
-"https://mscp1.gazduireradio.ro/radioplay-trance": {
-"bitrate": 63,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "https://mscp1.gazduireradio.ro/radioplay-trance",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
 "https://n0a.radiojar.com/fp5c3fgbyzzuv": {
 "bitrate": 128,
 "channels": 2,
@@ -13375,8 +13367,8 @@
 },
 "https://nfm-s1.bit-ns.cloud/stream1": {
 "error": "https://nfm-s1.bit-ns.cloud/stream1",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_403"
 },
@@ -14030,18 +14022,17 @@
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
-"error": "https://radio.ascultatare.ro:8058/stream",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://radio.ascultatare.ro:8058/stream",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "http_401",
+"status": "ok",
 "titles": true
 },
 "https://radio.campusbuzau.ro:8443/CAMPUS.mp3": {
@@ -14133,18 +14124,17 @@
 "bitrate": 320,
 "channels": 2,
 "codec": "aac",
-"error": "[Errno 104] Connection reset by peer",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://radio.lecymbal.ro/listen/aperitivo/radio.mp3",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": "AS13335",
 "playlist": 0,
 "sampleRate": 44100,
-"status": "tls",
+"status": "ok",
 "titles": true
 },
 "https://radio.lecymbal.ro/listen/apremer/apremer.mp3": {
@@ -14217,8 +14207,8 @@
 },
 "https://radio.mehedintiazi.ro/radio": {
 "error": "https://radio.mehedintiazi.ro/radio",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_403"
 },
@@ -14307,23 +14297,6 @@
 "status": "ok",
 "titles": false
 },
-"https://radio.sighet.xyz/listen/radio/radio.mp3": {
-"bitrate": 192,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://radio.sighet.xyz/listen/radio/radio.mp3",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
 "https://radio.sonicpanel.ro/8012/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -14394,8 +14367,8 @@
 },
 "https://radio.sonicpanel.ro/8102/stream": {
 "error": "https://radio.sonicpanel.ro/8102/stream",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -14537,8 +14510,8 @@
 },
 "https://radio.sonicpanel.ro:9110/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radio.sonic",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -14816,43 +14789,43 @@
 },
 "https://radiodacia01.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radiodacia02.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radiodacia03.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radiodacia04.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radiodacia05.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radiodacia06.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -14909,8 +14882,8 @@
 },
 "https://radiolive.radio-extrem.com:8004/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radiolive.r",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -14950,8 +14923,8 @@
 },
 "https://radiosentir.sytes.net/stream?1774626668225": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radiosentir",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -15178,15 +15151,15 @@
 },
 "https://s10.streamingcloud.online/stream/13664": {
 "error": "https://s10.streamingcloud.online/stream/13664",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_502"
 },
 "https://s10.streamingcloud.online/stream/13664/stream": {
 "error": "https://s10.streamingcloud.online/stream/13664/stream",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_502"
 },
@@ -15277,8 +15250,8 @@
 },
 "https://s11.ssl-stream.com:8807/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -15301,8 +15274,8 @@
 },
 "https://s138.radiolize.com/radio/8070/radio.mp3": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "silent"
 },
@@ -15393,8 +15366,8 @@
 },
 "https://s37.radiolize.com/radio/8100/radio.mp3": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "silent"
 },
@@ -15501,11 +15474,11 @@
 "titles": true
 },
 "https://s45.radiolize.com/radio/8060/radio.mp3": {
-"error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"error": "https://s45.radiolize.com/radio/8060/radio.mp3",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
-"status": "silent"
+"status": "http_502"
 },
 "https://s47.myradiostream.com/16234/listen.mp3": {
 "bitrate": 192,
@@ -15628,36 +15601,36 @@
 },
 "https://s9.webradio-hosting.com/proxy/rgmcolinde/stream": {
 "error": "s9.webradio-hosting.com",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://s9.webradio-hosting.com/proxy/rgmretro/stream": {
 "error": "s9.webradio-hosting.com",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://s9.webradio-hosting.com/proxy/rgmrock/stream": {
 "error": "s9.webradio-hosting.com",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://s9.webradio-hosting.com/proxy/rgmsoft/stream": {
 "error": "s9.webradio-hosting.com",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
 "https://s9.webradio-hosting.com/proxy/rgmtrap/stream": {
 "error": "s9.webradio-hosting.com",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "connect_timeout"
 },
@@ -15922,23 +15895,6 @@
 "codec": "mp3",
 "failures": 0,
 "finalUrl": "https://sonic.xservere.net/glasulortodoxiei/",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"https://sonic.xservere.net/glasulortodoxiei/stream": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://sonic.xservere.net/glasulortodoxiei/stream",
 "hls": false,
 "https": true,
 "icy": true,
@@ -16768,8 +16724,8 @@
 },
 "https://ssl.radios.show/8002/;": {
 "error": "https://ssl.radios.show/8002/;",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -16809,8 +16765,8 @@
 },
 "https://ssl.radios.show/8008/;": {
 "error": "https://ssl.radios.show/8008/;",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "not_audio_html"
 },
@@ -16935,22 +16891,22 @@
 },
 "https://ssl.surfmusic.de/s.php?s=http%3A%2F%2Fradiofanfmro.zapto.org%3A8585%2Flive": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
-"https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjRacjg1eC11U1hhQ1lvUU43a3lneWciLCJpYXQiOjE3OTcxOTM2NDIsImV4cCI6MTc5NzE5MzcwMn0.8Tr6NOelUpHwJqQK2MvR4vH1KQLeqAlyHyJoqRQbxLs": {
+"https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9uVC10UjhUVEY2Z0VxWEtGemFMWEEiLCJpYXQiOjE3OTczNjc1ODEsImV4cCI6MTc5NzM2NzY0MX0.qGf14GNz4wksgQOc6mtf9k6zWq7cw3EgJSTncAhX91E": {
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
 "failures": 0,
-"finalUrl": "https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imk5RGxhc2JVVEFpZTNpbmJ3NDNiRWciLCJpYXQiOjE3OTcyNzE1NTcsImV4cCI6MTc5NzI3MTYxN30.4_ynSAEnNJFlTmVPRx9gPzxd-Eck1SHtFDIHSuzmCRY",
+"finalUrl": "https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9OOVVhaXJ5UjJPX1ZSR3ZINlhvUkEiLCJpYXQiOjE3OTczNzcwMTksImV4cCI6MTc5NzM3NzA3OX0.z_ElGIw_2VRs_fn7ZkKXF-LfcBM3LNCt4xvoq_zFBP8",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": "AS16276",
 "playlist": 0,
 "sampleRate": 44100,
@@ -16991,17 +16947,17 @@
 "status": "ok",
 "titles": true
 },
-"https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IjhtcFlPUnhOUUJTU0M3dFFaZ3c2R2ciLCJpYXQiOjE3OTcxODgxNjIsImV4cCI6MTc5NzE4ODIyMn0.YMAzgR2qEmvKAWAMtwUqL4ZU_BHHLkWLXGEw5KYFNQE": {
+"https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikp4VGFnWnh3VGlPYWxMbVhncFVmUUEiLCJpYXQiOjE3OTczNjc1NzksImV4cCI6MTc5NzM2NzYzOX0.5Cuv_cGkaJc3YLIlugjxpL4mjgt0sRA-B4ppaj5zbv8": {
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
 "failures": 0,
-"finalUrl": "https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkZfTlYxNzBnUVlhZXBfbTQ1X1FTRlEiLCJpYXQiOjE3OTcyNzE2MzYsImV4cCI6MTc5NzI3MTY5Nn0.6o3YPyPmp_dcpSMn0UZMbnV-JZyolj03S4XcGvH5-hw",
+"finalUrl": "https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNGSm1xRmRrUmdPTnUySmctV1d4U3ciLCJpYXQiOjE3OTczNzcwMjEsImV4cCI6MTc5NzM3NzA4MX0.k4SMysb2KhEO6D5U2puBxGR-Youd_4nUsM2Nzh-GIBQ",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
@@ -17010,8 +16966,8 @@
 },
 "https://stream-galati.radiogalati.ro/": {
 "error": "",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "silent"
 },
@@ -17512,18 +17468,17 @@
 "bitrate": 320,
 "channels": 2,
 "codec": "mp3",
-"error": "https://stream.radioboom.ro/listen/boom_gold/radio.mp3",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://stream.radioboom.ro/listen/boom_gold/radio.mp3",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "http_502",
+"status": "ok",
 "titles": true
 },
 "https://stream.radioboom.ro/listen/boom_house_music/radio.mp3": {
@@ -17581,18 +17536,17 @@
 "bitrate": 320,
 "channels": 2,
 "codec": "mp3",
-"error": "[Errno 111] Connection refused",
-"failures": 1,
+"failures": 0,
 "finalUrl": "https://stream.radioboom.ro:8500/radio.mp3",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-13",
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
-"status": "connect_error",
+"status": "ok",
 "titles": true
 },
 "https://stream.radioboom.ro:8520/radio.mp3": {
@@ -19399,15 +19353,15 @@
 },
 "https://streaming12.elitecomunicacion.es:8096/stream3": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://streaming12.elitecomunicacion.es:8102/stream3": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -19581,6 +19535,23 @@
 "status": "ok",
 "titles": true
 },
+"https://trance.radioplay.ro/mp3": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://trance.radioplay.ro/mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-15",
+"lastOk": "2026-12-15",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://trancelive.radionoise.ro:9060/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -19668,92 +19639,92 @@
 },
 "https://web.smartradio.ro:8443/smartaltro": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartchampselysees": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartforchristmas": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartfusion": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartgroovy": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartlounge": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartmove": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartnroll": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartontrend": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartoxfordstreet": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartrave": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartsoundtrack": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://web.smartradio.ro:8443/smartstreet": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -19929,8 +19900,8 @@
 },
 "https://x0.at/whlG.mp3": {
 "error": "https://x0.at/whlG.mp3",
-"failures": 2,
-"lastCheck": "2026-12-14",
+"failures": 3,
+"lastCheck": "2026-12-15",
 "lastOk": null,
 "status": "http_503"
 },
@@ -19952,5 +19923,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-14"
+"updated": "2026-12-15"
 }
