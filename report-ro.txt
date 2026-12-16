@@ -5,5 +5,5 @@ stations: 786
   primary source https: 603
   with category: 584
   with region: 250
-pipeline: drafts=836, dropped_blocklist=5, dropped_no_working_source=50, rb_entries=939
-validation: connect_timeout=6, http_403=2, http_502=4, http_503=1, not_audio_html=5, ok=17, silent=6, tls_cert=28
+pipeline: drafts=835, dropped_blocklist=5, dropped_no_working_source=49, rb_entries=938
+validation: connect_timeout=6, http_403=2, http_502=4, not_audio_html=5, ok=3, silent=6, tls_cert=28

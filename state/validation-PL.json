@@ -1198,13 +1198,6 @@
 "reason": "unsupported_format",
 "w": 16
 },
-"https://hardbanrecordslab.online/wp-content/uploads/2026/09/hrl-master-logo.png": {
-"format": "png",
-"h": 184,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 200
-},
 "https://host89747.iqhs.pl/song/radio/logo.png": {
 "format": "png",
 "h": 1024,
@@ -5890,12 +5883,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "[Errno 111] Connection refused",
-"failures": 2,
+"failures": 3,
 "finalUrl": "http://eu8.fastcast4u.com:5568/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-15",
+"lastCheck": "2026-12-16",
 "lastOk": "2026-12-07",
 "network": null,
 "playlist": 0,
@@ -6549,6 +6542,23 @@
 "status": "ok",
 "titles": true
 },
+"http://live.r357.eu/": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://n01-us2.rcs.revma.com/an1ugyygzk8uv?rj-ttl=5&rj-tok=AAABon9PJPYAKN8d27jf1xMRfQ",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "http://lodz.radio.pionier.net.pl:8000/radiozak.ogg": {
 "bitrate": 160,
 "channels": 2,
@@ -7172,18 +7182,17 @@
 "bitrate": 96,
 "channels": 2,
 "codec": "mp3",
-"error": "",
-"failures": 2,
+"failures": 0,
 "finalUrl": "http://radio.lttstore.pl:8000/radio",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-09",
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
 "network": null,
 "playlist": 0,
-"sampleRate": 32000,
-"status": "silent",
+"sampleRate": 44100,
+"status": "ok",
 "titles": false
 },
 "http://radio.modules.pl:8500/;stream/1": {
@@ -7217,6 +7226,23 @@
 "network": "AS30838",
 "playlist": 1,
 "sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"http://radio.rockserwis.fm/live": {
+"bitrate": 139,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://stream9.nadaje.com:8002/live",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
 "status": "ok",
 "titles": true
 },
@@ -12012,18 +12038,17 @@
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
-"error": "",
-"failures": 2,
+"failures": 0,
 "finalUrl": "https://eu1.fastcast4u.com/proxy/milosierdzie?mp=/1",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-08",
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
 "network": null,
 "playlist": 0,
 "sampleRate": 48000,
-"status": "silent",
+"status": "ok",
 "titles": false
 },
 "https://eu4.fastcast4u.com/proxy/bondpley/stream": {
@@ -12813,12 +12838,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://listen.radioking.com/radio/274180/stream/320404",
-"failures": 2,
+"failures": 3,
 "finalUrl": "https://listen.radioking.com/radio/274180/stream/320404",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-15",
+"lastCheck": "2026-12-16",
 "lastOk": "2026-12-07",
 "network": "AS12876",
 "playlist": 0,
@@ -13370,6 +13395,23 @@
 "status": "ok",
 "titles": true
 },
+"https://pl.cdn.eurozet.pl/plu-bdg.mp3": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://pl05.cdn.eurozet.pl/plu-bdg.mp3?redirected=05",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "https://pl.cdn.eurozet.pl/plu-waw.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -13393,23 +13435,6 @@
 "codec": "mp3",
 "failures": 0,
 "finalUrl": "https://pl02.cdn.eurozet.pl/plu-waw.mp3?redirected=02",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
-"https://pl05.cdn.eurozet.pl/plu-bdg.mp3?redirected=05": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://pl05.cdn.eurozet.pl/plu-bdg.mp3?redirected=05",
 "hls": false,
 "https": true,
 "icy": true,
@@ -13744,24 +13769,6 @@
 "status": "ok",
 "titles": true
 },
-"https://radio.castpol.pl:8060/radio": {
-"bitrate": 256,
-"channels": 2,
-"codec": "mp3",
-"error": "[Errno 111] Connection refused",
-"failures": 2,
-"finalUrl": "https://radio.castpol.pl:8060/radio",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-07",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "connect_error",
-"titles": true
-},
 "https://radio.castpol.pl:8210/radio.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -13881,13 +13888,6 @@
 "status": "ok",
 "titles": true
 },
-"https://radio.hardbanrecordslab.online/listen/skomrakus_radio/radio.mp3": {
-"error": "radio.hardbanrecordslab.online",
-"failures": 5,
-"lastCheck": "2026-12-14",
-"lastOk": null,
-"status": "connect_timeout"
-},
 "https://radio.hszyr.space/": {
 "error": "decoded 1.76s",
 "failures": 5,
@@ -13928,6 +13928,13 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
+},
+"https://radio357.pl/": {
+"error": "https://radio357.pl/",
+"failures": 1,
+"lastCheck": "2026-12-16",
+"lastOk": null,
+"status": "not_audio_html"
 },
 "https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8": {
 "bitrate": 95,
@@ -14036,12 +14043,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://radioitalo4you.net/listen_url/italo4you_s0_256.pls",
-"failures": 2,
+"failures": 3,
 "finalUrl": "http://s0.radiohost.pl:8018/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-15",
+"lastCheck": "2026-12-16",
 "lastOk": "2026-12-07",
 "network": "AS57480",
 "playlist": 1,
@@ -16293,6 +16300,23 @@
 "status": "ok",
 "titles": true
 },
+"https://s3.slotex.pl/shoutcast/7230/stream?sid=1": {
+"bitrate": 127,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://s3.slotex.pl:7230/stream/1/?sid=1",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://s3.slotex.pl/shoutcast/7284/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -16681,23 +16705,6 @@
 "status": "ok",
 "titles": false
 },
-"https://s3.slotex.pl:7230/stream/1/?sid=1": {
-"bitrate": 128,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "https://s3.slotex.pl:7230/stream/1/?sid=1",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
 "https://s3.slotex.pl:7278/stream/": {
 "bitrate": 192,
 "channels": 2,
@@ -16885,13 +16892,6 @@
 "status": "ok",
 "titles": true
 },
-"https://s37.radiolize.com/radio/8030/radio.mp3": {
-"error": "https://s37.radiolize.com/radio/8030/radio.mp3",
-"failures": 5,
-"lastCheck": "2026-12-14",
-"lastOk": null,
-"status": "http_502"
-},
 "https://s4.awiro.xyz/stream": {
 "error": "https://s4.awiro.xyz/stream",
 "failures": 5,
@@ -16955,12 +16955,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://s7.radiohost.pl/panel2/",
-"failures": 2,
+"failures": 3,
 "finalUrl": "http://51.255.8.139:8738/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-15",
+"lastCheck": "2026-12-16",
 "lastOk": "2026-12-07",
 "network": "AS16276",
 "playlist": 1,
@@ -20427,5 +20427,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-15"
+"updated": "2026-12-16"
 }

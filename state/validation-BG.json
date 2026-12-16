@@ -77,10 +77,12 @@
 "31.13.217.76": "AS34224",
 "31.13.223.148": "AS34224",
 "37.187.7.232": "AS16276",
+"40.160.2.22": "",
 "46.10.161.93": "AS8866",
 "49.12.236.128": "AS24940",
 "5.104.174.128": "AS57344",
 "51.158.62.90": "AS12876",
+"51.159.194.7": "",
 "51.178.26.150": "AS16276",
 "51.38.2.73": "AS16276",
 "62.204.158.5": "",
@@ -435,6 +437,13 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 512
+},
+"https://i.postimg.cc/7ZycjgfC/file-00000000301481f4b4b09cd4a6d1786c.png": {
+"format": "png",
+"h": 800,
+"lastCheck": "2026-12-16",
+"ok": true,
+"w": 800
 },
 "https://i.postimg.cc/jdVgYPdj/logo600.jpg": {
 "lastCheck": "2026-12-14",
@@ -3119,6 +3128,23 @@
 "status": "ok",
 "titles": false
 },
+"http://player.radio-powerplay.com:1300/stream": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://player.radio-powerplay.com:1300/stream",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "http://radio.chanove.com:8000/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -3172,8 +3198,8 @@
 },
 "http://radiocp.novahost.bg:2199/tunein/mnikolov.pls": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radiocp.nov",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -3196,8 +3222,8 @@
 },
 "http://rnmediagroup.com:10000/;": {
 "error": "http://rnmediagroup.com:10000/;",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "http_401"
 },
@@ -3733,12 +3759,12 @@
 "channels": 2,
 "codec": "vorbis",
 "error": "www.radiok2.bg",
-"failures": 2,
+"failures": 3,
 "finalUrl": "http://stream.radiok2.bg:8000/rk2",
 "hls": false,
 "https": false,
 "icy": false,
-"lastCheck": "2026-12-15",
+"lastCheck": "2026-12-16",
 "lastOk": "2026-12-13",
 "network": "AS8866",
 "playlist": 1,
@@ -3765,29 +3791,29 @@
 },
 "http://www.ultranet.biz/ultrablagoevgrad.m3u": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "http://www.ultranet.biz/vegasandanski.m3u": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://141.147.25.113:8000/radio.mp3": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://149.13.0.81/radio1rock128": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: IP address mismatch, certificate is not valid for '149.13.0.",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -3997,8 +4023,8 @@
 },
 "https://a13.asurahosting.com/listen/radio_bizonio_2/radio.mp3": {
 "error": "https://a13.asurahosting.com/listen/radio_bizonio_2/radio.mp3",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "http_404"
 },
@@ -4122,16 +4148,16 @@
 "titles": true
 },
 "https://c30.radioboss.fm:8758/autodj": {
-"error": "decoded 1.11s",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"error": "decoded 1.19s",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "decode_failed"
 },
 "https://c30.radioboss.fm:8758/live": {
 "error": "decoded 1.11s",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "decode_failed"
 },
@@ -4749,22 +4775,22 @@
 },
 "https://extrahitfolk.com:8080/aac": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://focusradio.dataserv.cc/1": {
 "error": "https://focusradio.dataserv.cc/1",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "http_403"
 },
 "https://focusradio.dataserv.cc/1?station=focus": {
 "error": "https://focusradio.dataserv.cc/1?station=focus",
-"failures": 2,
-"lastCheck": "2026-12-15",
+"failures": 3,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "http_403"
 },
@@ -4889,8 +4915,8 @@
 },
 "https://lb-hls.cdn.bg/2003/fls/BINAR-BgPop.stream/playlist.m3u8": {
 "error": "",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "silent"
 },
@@ -5047,6 +5073,23 @@
 "status": "ok",
 "titles": false
 },
+"https://listen.nobexradio.com/station_bladeradio": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://listen.nobexradio.com/station_bladeradio",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-16",
+"lastOk": "2026-12-16",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://listen.radiofolkmix.com/folkmixios": {
 "bitrate": 256,
 "channels": 2,
@@ -5151,8 +5194,8 @@
 },
 "https://live.easyradio.bg/flac": {
 "error": "decoded 0.17s",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "decode_failed"
 },
@@ -5192,8 +5235,8 @@
 },
 "https://live.radio.bgonair.bg/RadioBOA": {
 "error": "https://live.radio.bgonair.bg/RadioBOA",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "http_403"
 },
@@ -6542,29 +6585,29 @@
 },
 "https://radio.jump.bg:7028/live": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radio.jump.",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radio.jump.bg:7181/live": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radio.jump.",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radio.jump.bg:7332/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radio.jump.",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
 "https://radio.mitropolia-sofia.org:7610/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -6655,8 +6698,8 @@
 },
 "https://radiocp.jump.bg/proxy/stan1?mp=/live": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radiocp.jum",
-"failures": 3,
-"lastCheck": "2026-12-15",
+"failures": 4,
+"lastCheck": "2026-12-16",
 "lastOk": null,
 "status": "tls_cert"
 },
@@ -7511,5 +7554,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-15"
+"updated": "2026-12-16"
 }
