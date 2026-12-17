@@ -376,6 +376,13 @@
 "ok": false,
 "reason": "HTTPError"
 },
+"https://e-volution.media/wp-content/uploads/2026/05/cropped-E-volution-4-150x150.png": {
+"format": "png",
+"h": 150,
+"lastCheck": "2026-12-17",
+"ok": true,
+"w": 150
+},
 "https://easyradio.bg/apple-touch-icon.png": {
 "format": "png",
 "h": 180,
@@ -3759,12 +3766,12 @@
 "channels": 2,
 "codec": "vorbis",
 "error": "www.radiok2.bg",
-"failures": 3,
+"failures": 4,
 "finalUrl": "http://stream.radiok2.bg:8000/rk2",
 "hls": false,
 "https": false,
 "icy": false,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-13",
 "network": "AS8866",
 "playlist": 1,
@@ -4206,6 +4213,23 @@
 "icy": true,
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
+"network": "AS24940",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://cast4.my-control-panel.com/proxy/rosen/stream": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://cast4.my-control-panel.com/proxy/rosen/stream",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-17",
+"lastOk": "2026-12-17",
 "network": "AS24940",
 "playlist": 0,
 "sampleRate": 44100,
@@ -4789,8 +4813,8 @@
 },
 "https://focusradio.dataserv.cc/1?station=focus": {
 "error": "https://focusradio.dataserv.cc/1?station=focus",
-"failures": 3,
-"lastCheck": "2026-12-16",
+"failures": 4,
+"lastCheck": "2026-12-17",
 "lastOk": null,
 "status": "http_403"
 },
@@ -7554,5 +7578,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-16"
+"updated": "2026-12-17"
 }

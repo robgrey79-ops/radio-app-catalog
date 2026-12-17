@@ -5883,12 +5883,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "[Errno 111] Connection refused",
-"failures": 3,
+"failures": 4,
 "finalUrl": "http://eu8.fastcast4u.com:5568/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-07",
 "network": null,
 "playlist": 0,
@@ -12838,12 +12838,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://listen.radioking.com/radio/274180/stream/320404",
-"failures": 3,
+"failures": 4,
 "finalUrl": "https://listen.radioking.com/radio/274180/stream/320404",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-07",
 "network": "AS12876",
 "playlist": 0,
@@ -13929,13 +13929,6 @@
 "status": "ok",
 "titles": true
 },
-"https://radio357.pl/": {
-"error": "https://radio357.pl/",
-"failures": 1,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "not_audio_html"
-},
 "https://radio357.s3.eu-central-1.amazonaws.com/stream/29ce0221-3d37-47d9-97b9-559cfad16ed3.m3u8": {
 "bitrate": 95,
 "channels": 2,
@@ -14043,12 +14036,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://radioitalo4you.net/listen_url/italo4you_s0_256.pls",
-"failures": 3,
+"failures": 4,
 "finalUrl": "http://s0.radiohost.pl:8018/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-07",
 "network": "AS57480",
 "playlist": 1,
@@ -16955,12 +16948,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "https://s7.radiohost.pl/panel2/",
-"failures": 3,
+"failures": 4,
 "finalUrl": "http://51.255.8.139:8738/stream",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-07",
 "network": "AS16276",
 "playlist": 1,
@@ -18726,6 +18719,13 @@
 "status": "ok",
 "titles": false
 },
+"https://stream2.nadaje.com:11141/rdc": {
+"error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
+"failures": 1,
+"lastCheck": "2026-12-17",
+"lastOk": null,
+"status": "tls"
+},
 "https://stream2.prw.pl:8001/radioram": {
 "bitrate": 320,
 "channels": 2,
@@ -20427,5 +20427,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-16"
+"updated": "2026-12-17"
 }

@@ -1206,6 +1206,13 @@
 "ok": true,
 "w": 512
 },
+"https://frequencytherapyradio.ro/assets/logo.png": {
+"format": "png",
+"h": 1254,
+"lastCheck": "2026-12-17",
+"ok": true,
+"w": 1254
+},
 "https://ftp.ziuadecj.ro/images/ziuadecluj.png": {
 "format": "png",
 "h": 50,
@@ -2640,14 +2647,6 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 128
-},
-"https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fs10.streamingcloud.online&size=128": {
-"format": "png",
-"h": 24,
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "too_small",
-"w": 24
 },
 "https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicssl.namehost.ro&size=128": {
 "format": "png",
@@ -9652,12 +9651,12 @@
 "channels": 2,
 "codec": "mp3",
 "error": "",
-"failures": 3,
+"failures": 4,
 "finalUrl": "https://catedrala.arad1.ro:8443/catedrala",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-16",
+"lastCheck": "2026-12-17",
 "lastOk": "2026-12-13",
 "network": null,
 "playlist": 0,
@@ -14508,6 +14507,23 @@
 "status": "ok",
 "titles": true
 },
+"https://radio.sonicpanel.ro:8182/stream": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.sonicpanel.ro:8182/stream",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-17",
+"lastOk": "2026-12-17",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://radio.sonicpanel.ro:9110/stream": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'radio.sonic",
 "failures": 4,
@@ -15156,13 +15172,6 @@
 "lastOk": null,
 "status": "http_502"
 },
-"https://s10.streamingcloud.online/stream/13664/stream": {
-"error": "https://s10.streamingcloud.online/stream/13664/stream",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "http_502"
-},
 "https://s10.webradio-hosting.com/proxy/constant/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -15607,13 +15616,6 @@
 "status": "connect_timeout"
 },
 "https://s9.webradio-hosting.com/proxy/rgmretro/stream": {
-"error": "s9.webradio-hosting.com",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
-},
-"https://s9.webradio-hosting.com/proxy/rgmrock/stream": {
 "error": "s9.webradio-hosting.com",
 "failures": 4,
 "lastCheck": "2026-12-16",
@@ -19916,5 +19918,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-16"
+"updated": "2026-12-17"
 }
