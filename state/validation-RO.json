@@ -50,6 +50,7 @@
 "15.237.18.28": "AS16509",
 "152.53.153.13": "AS197540",
 "152.53.154.253": "",
+"157.180.110.13": "AS24940",
 "157.180.111.249": "",
 "157.90.147.105": "",
 "157.90.35.96": "",
@@ -63,6 +64,7 @@
 "162.244.80.34": "AS19624",
 "162.244.80.37": "",
 "162.55.4.218": "AS24940",
+"164.68.122.137": "AS51167",
 "167.114.113.208": "AS16276",
 "167.114.153.222": "",
 "167.114.156.116": "",
@@ -570,6 +572,13 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 512
+},
+"https://andreiburdusa.site/images/adn-fm-portret.png": {
+"format": "png",
+"h": 700,
+"lastCheck": "2026-12-18",
+"ok": true,
+"w": 700
 },
 "https://antennaweb.it/wp-content/uploads/2024/07/Antenna-Web-Oradea-romania.png": {
 "format": "png",
@@ -1284,13 +1293,6 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 555
-},
-"https://i.postimg.cc/BbMm93G6/rdj1-noua.jpg": {
-"format": "jpeg",
-"h": 469,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 359
 },
 "https://i0.wp.com/foter.ro/wp-content/uploads/2015/02/28889_siculus.jpg?w=750&ssl=1": {
 "lastCheck": "2026-12-14",
@@ -2144,6 +2146,13 @@
 "reason": "too_small",
 "w": 79
 },
+"https://ragnarokaimusic.com/assets/golden-eclipse-512.jpg": {
+"format": "jpeg",
+"h": 512,
+"lastCheck": "2026-12-18",
+"ok": true,
+"w": 512
+},
 "https://raw.githubusercontent.com/raulmagerusan/radiosoundtm.github.io/refs/heads/main/logo-small.png": {
 "format": "png",
 "h": 1000,
@@ -2325,13 +2334,6 @@
 "ok": true,
 "w": 365
 },
-"https://sp-ao.shortpixel.ai/client/to_auto,q_glossy,ret_img,w_180,h_180/https://radiogmusic.com/wp-content/uploads/2020/04/cropped-fav-icon-180x180.png": {
-"format": "png",
-"h": 180,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 180
-},
 "https://spacefm.ro/wp-content/uploads/2022/04/Logo-alb.png": {
 "format": "png",
 "h": 1938,
@@ -2380,13 +2382,6 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 200
-},
-"https://static.wixstatic.com/media/2bbd78_a51b1b16db544c5a8c15c35f3aa814dd~mv2.png/v1/fill/w_386,h_304,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/PicsArt_05-19-04_25_59.png": {
-"format": "png",
-"h": 304,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 386
 },
 "https://static.wixstatic.com/media/afff71_463f41819a67472587d781fce01e63c9~mv2.jpg/v1/fill/w_218,h_223,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/afff71_463f41819a67472587d781fce01e63c9~mv2.jpg": {
 "format": "jpeg",
@@ -3812,13 +3807,6 @@
 "ok": true,
 "w": 320
 },
-"https://www.radioexpert.net/radio-logo/romania/radio-balkan-romania-785-doar-internet-romania-320.jpg": {
-"format": "jpeg",
-"h": 240,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 320
-},
 "https://www.radioexpert.net/radio-logo/romania/radio-dacia-pro-arges-383-arge%C8%99-romania-320.jpg": {
 "format": "jpeg",
 "h": 240,
@@ -4721,13 +4709,6 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
-},
-"http://142.132.213.6:8504/stream": {
-"error": "142.132.213.6",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
 },
 "http://157.90.35.96:8211/stream": {
 "bitrate": 128,
@@ -10854,13 +10835,6 @@
 "status": "ok",
 "titles": true
 },
-"https://listen.blacklotusmusic.life/stream/main": {
-"error": "https://listen.blacklotusmusic.life/stream/main",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "http_502"
-},
 "https://listen.moinestifm.ro/radio.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -13347,6 +13321,23 @@
 "status": "ok",
 "titles": true
 },
+"https://mpc.myradiostream.eu/stream/ragnarokaiinternationalradio": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://mpc.myradiostream.eu/stream/ragnarokaiinternationalradio",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": "AS51167",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://n0a.radiojar.com/fp5c3fgbyzzuv": {
 "bitrate": 128,
 "channels": 2,
@@ -14364,13 +14355,6 @@
 "status": "ok",
 "titles": false
 },
-"https://radio.sonicpanel.ro/8102/stream": {
-"error": "https://radio.sonicpanel.ro/8102/stream",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "not_audio_html"
-},
 "https://radio.sonicpanel.ro/8104/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -14810,13 +14794,6 @@
 "lastOk": null,
 "status": "tls_cert"
 },
-"https://radiodacia02.live.nt.ro/": {
-"error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "tls_cert"
-},
 "https://radiodacia03.live.nt.ro/": {
 "error": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
 "failures": 4,
@@ -15165,13 +15142,6 @@
 "status": "ok",
 "titles": false
 },
-"https://s10.streamingcloud.online/stream/13664": {
-"error": "https://s10.streamingcloud.online/stream/13664",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "http_502"
-},
 "https://s10.webradio-hosting.com/proxy/constant/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -15506,6 +15476,23 @@
 "status": "ok",
 "titles": true
 },
+"https://s5.citrus3.com:8828/stream": {
+"bitrate": 128,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://s5.citrus3.com:8828/stream",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": "AS24940",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://s5.radio.co/s08e5c5875/listen": {
 "bitrate": 192,
 "channels": 2,
@@ -15607,34 +15594,6 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
-},
-"https://s9.webradio-hosting.com/proxy/rgmcolinde/stream": {
-"error": "s9.webradio-hosting.com",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
-},
-"https://s9.webradio-hosting.com/proxy/rgmretro/stream": {
-"error": "s9.webradio-hosting.com",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
-},
-"https://s9.webradio-hosting.com/proxy/rgmsoft/stream": {
-"error": "s9.webradio-hosting.com",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
-},
-"https://s9.webradio-hosting.com/proxy/rgmtrap/stream": {
-"error": "s9.webradio-hosting.com",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "connect_timeout"
 },
 "https://securestreams.autopo.st:2490/": {
 "bitrate": 128,
@@ -16898,40 +16857,6 @@
 "lastOk": null,
 "status": "tls_cert"
 },
-"https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ik9uVC10UjhUVEY2Z0VxWEtGemFMWEEiLCJpYXQiOjE3OTczNjc1ODEsImV4cCI6MTc5NzM2NzY0MX0.qGf14GNz4wksgQOc6mtf9k6zWq7cw3EgJSTncAhX91E": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im9OOVVhaXJ5UjJPX1ZSR3ZINlhvUkEiLCJpYXQiOjE3OTczNzcwMTksImV4cCI6MTc5NzM3NzA3OX0.z_ElGIw_2VRs_fn7ZkKXF-LfcBM3LNCt4xvoq_zFBP8",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-15",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ikp4VGFnWnh3VGlPYWxMbVhncFVmUUEiLCJpYXQiOjE3OTczNjc1NzksImV4cCI6MTc5NzM2NzYzOX0.5Cuv_cGkaJc3YLIlugjxpL4mjgt0sRA-B4ppaj5zbv8": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNGSm1xRmRrUmdPTnUySmctV1d4U3ciLCJpYXQiOjE3OTczNzcwMjEsImV4cCI6MTc5NzM3NzA4MX0.k4SMysb2KhEO6D5U2puBxGR-Youd_4nUsM2Nzh-GIBQ",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-15",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
 "https://stream-galati.radiogalati.ro/": {
 "error": "",
 "failures": 4,
@@ -17925,6 +17850,23 @@
 "status": "ok",
 "titles": true
 },
+"https://stream.zeno.fm/7aawq7feqrhvv": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://stream-175.surfernetwork.com/7aawq7feqrhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3YWF3cTdmZXFyaHZ2IiwiaG9zdCI6InN0cmVhbS0xNzUuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IlE5M1lucnFjVExtMVRhRWZrd25LR1EiLCJpYXQiOjE3OTc1ODcyODMsImV4cCI6MTc5NzU4NzM0M30.xyRbDYyzvWW8hz4rfR3J4Dj0LjXi-HVDfEmvMf5EHmk",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://stream.zeno.fm/7s5mmrtzmuhvv": {
 "bitrate": 128,
 "channels": 2,
@@ -18075,6 +18017,23 @@
 "network": null,
 "playlist": 0,
 "sampleRate": 48000,
+"status": "ok",
+"titles": true
+},
+"https://stream.zeno.fm/cb4dyqnat4itv": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://stream-179.surfernetwork.com/cb4dyqnat4itv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJjYjRkeXFuYXQ0aXR2IiwiaG9zdCI6InN0cmVhbS0xNzkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkE5ZjJrOHFUUy02cVBnOUhnRDdqMkEiLCJpYXQiOjE3OTc1ODcyODQsImV4cCI6MTc5NzU4NzM0NH0.9_XgcLMn2V5yp8L_Lk9BRcE9GsqkcfxlLd2mX7LSxMM",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
 "status": "ok",
 "titles": true
 },
@@ -19918,5 +19877,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-17"
+"updated": "2026-12-18"
 }

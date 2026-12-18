@@ -5,5 +5,5 @@ stations: 259
   primary source https: 175
   with category: 177
   with region: 91
-pipeline: drafts=274, dropped_broken_name=9, dropped_no_working_source=15, rb_entries=385
-validation: header_timeout=1, http_403=1, ok=1
+pipeline: drafts=272, dropped_broken_name=9, dropped_no_working_source=13, rb_entries=383
+validation: 

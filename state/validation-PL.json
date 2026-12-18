@@ -393,11 +393,6 @@
 "ok": false,
 "reason": "not_https"
 },
-"http://radio.rozaniec.info/resources/favicon.ico": {
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "not_https"
-},
 "http://radioakord.cba.pl///templates/dd_wildlion_37/favicon.ico": {
 "lastCheck": "2026-12-14",
 "ok": false,
@@ -1198,13 +1193,6 @@
 "reason": "unsupported_format",
 "w": 16
 },
-"https://host89747.iqhs.pl/song/radio/logo.png": {
-"format": "png",
-"h": 1024,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 1536
-},
 "https://houseoffunk.eu/favicon.png": {
 "format": "png",
 "h": 40,
@@ -1842,13 +1830,6 @@
 "ok": false,
 "reason": "HTTPError"
 },
-"https://radioitalo4you.net/images/favicons/apple-touch-icon-120x120.png": {
-"format": "png",
-"h": 120,
-"lastCheck": "2026-12-14",
-"ok": true,
-"w": 120
-},
 "https://radiokampus.fm/assets/1338/banner_kampus.png": {
 "format": "png",
 "h": 3123,
@@ -2476,14 +2457,6 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 1418
-},
-"https://www.kcht.eu/favicon.ico": {
-"format": "png",
-"h": 32,
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "too_small",
-"w": 32
 },
 "https://www.legnica.fm/templates/kinduprwdlegnicafm/favicon.ico": {
 "format": "ico",
@@ -5878,24 +5851,6 @@
 "status": "ok",
 "titles": true
 },
-"http://eu8.fastcast4u.com:5568/stream": {
-"bitrate": 96,
-"channels": 2,
-"codec": "mp3",
-"error": "[Errno 111] Connection refused",
-"failures": 4,
-"finalUrl": "http://eu8.fastcast4u.com:5568/stream",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-17",
-"lastOk": "2026-12-07",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "connect_error",
-"titles": true
-},
 "http://graj.radiokolobrzeg.pl:8000/": {
 "bitrate": 192,
 "channels": 2,
@@ -6967,23 +6922,6 @@
 "status": "ok",
 "titles": true
 },
-"http://plus-gdansk-01.eurozet.pl:8500/": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://pl06.cdn.eurozet.pl/plu-gdn.mp3?redirected=06",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
 "http://plus-warszawa-01.eurozet.pl:8500/listen.pls": {
 "bitrate": 128,
 "channels": 2,
@@ -7246,6 +7184,23 @@
 "status": "ok",
 "titles": true
 },
+"http://radio.rockserwis.fm/live.aac": {
+"bitrate": 64,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "http://stream9.nadaje.com:8002/live.aac",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": true
+},
 "http://radio.tyflopodcast.net:8000/listen.pls": {
 "bitrate": 192,
 "channels": 2,
@@ -7254,23 +7209,6 @@
 "finalUrl": "https://radio.tyflopodcast.net/",
 "hls": false,
 "https": true,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": null,
-"playlist": 1,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
-"http://radio2.rozaniec.info:5696/listen.pls?sid=1": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "http://radio2.rozaniec.info:5696/stream",
-"hls": false,
-"https": false,
 "icy": true,
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
@@ -10623,23 +10561,6 @@
 "status": "ok",
 "titles": true
 },
-"http://stream9.nadaje.com:8002/live.aac": {
-"bitrate": 64,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "http://stream9.nadaje.com:8002/live.aac",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": null,
-"playlist": 0,
-"sampleRate": 48000,
-"status": "ok",
-"titles": true
-},
 "http://streaming.g-news.pl:8050/leliwa.m3u": {
 "bitrate": 128,
 "channels": 2,
@@ -11285,23 +11206,6 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
-},
-"http://zet-net-01.cdn.eurozet.pl:8400/": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "http://zt05.cdn.eurozet.pl/zet-old.mp3?redirected=05",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
 },
 "http://zetkid-01.cdn.eurozet.pl:8434/listen.pls": {
 "bitrate": 128,
@@ -12357,6 +12261,23 @@
 "status": "ok",
 "titles": false
 },
+"https://ic1.smcdn.pl/2060-2.aac": {
+"bitrate": 48,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://ic1.smcdn.pl/2060-2.aac",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
+},
 "https://ic1.smcdn.pl/2160-1.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -12831,24 +12752,6 @@
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
-"titles": true
-},
-"https://listen.radioking.com/radio/274180/stream/320404": {
-"bitrate": 192,
-"channels": 2,
-"codec": "mp3",
-"error": "https://listen.radioking.com/radio/274180/stream/320404",
-"failures": 4,
-"finalUrl": "https://listen.radioking.com/radio/274180/stream/320404",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-17",
-"lastOk": "2026-12-07",
-"network": "AS12876",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "http_401",
 "titles": true
 },
 "https://listen.radioking.com/radio/32726/stream/68873": {
@@ -13407,6 +13310,23 @@
 "lastCheck": "2026-12-16",
 "lastOk": "2026-12-16",
 "network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
+"https://pl.cdn.eurozet.pl/plu-gdn.mp3": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://pl04.cdn.eurozet.pl/plu-gdn.mp3?redirected=04",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-18",
+"lastOk": "2026-12-18",
+"network": null,
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -14029,24 +13949,6 @@
 "playlist": 0,
 "sampleRate": 48000,
 "status": "ok",
-"titles": true
-},
-"https://radioitalo4you.net/listen_url/italo4you_s0_256.pls": {
-"bitrate": 256,
-"channels": 2,
-"codec": "mp3",
-"error": "https://radioitalo4you.net/listen_url/italo4you_s0_256.pls",
-"failures": 4,
-"finalUrl": "http://s0.radiohost.pl:8018/stream",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-17",
-"lastOk": "2026-12-07",
-"network": "AS57480",
-"playlist": 1,
-"sampleRate": 44100,
-"status": "http_404",
 "titles": true
 },
 "https://radiokapitalpl.out.airtime.pro/radiokapitalpl_a": {
@@ -18719,13 +18621,6 @@
 "status": "ok",
 "titles": false
 },
-"https://stream2.nadaje.com:11141/rdc": {
-"error": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)",
-"failures": 1,
-"lastCheck": "2026-12-17",
-"lastOk": null,
-"status": "tls"
-},
 "https://stream2.prw.pl:8001/radioram": {
 "bitrate": 320,
 "channels": 2,
@@ -20427,5 +20322,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-17"
+"updated": "2026-12-18"
 }

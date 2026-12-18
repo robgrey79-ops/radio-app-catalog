@@ -179,11 +179,6 @@
 "ok": false,
 "reason": "not_https"
 },
-"http://radiomaia.com/wp-content/themes/radio/images/favicons/apple-touch-icon-120x120.png": {
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "not_https"
-},
 "http://www.bumerangfm.net/images/logo.jpg": {
 "lastCheck": "2026-12-14",
 "ok": false,
@@ -631,11 +626,6 @@
 "lastCheck": "2026-12-14",
 "ok": true,
 "w": 300
-},
-"https://radiobizonio.com/images/152x152/20845598/Logo-h5xaEmKq3AFQq1yy02vy5w-LKUtvUEy37k0j26CfyToEw.png": {
-"lastCheck": "2026-12-14",
-"ok": false,
-"reason": "HTTPError"
 },
 "https://radiodns.mpbnl.nl/logos/note/note-fm.png": {
 "format": "png",
@@ -3227,13 +3217,6 @@
 "status": "ok",
 "titles": true
 },
-"http://rnmediagroup.com:10000/;": {
-"error": "http://rnmediagroup.com:10000/;",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "http_401"
-},
 "http://rnmediagroup.com:9000/;": {
 "bitrate": 320,
 "channels": 2,
@@ -4027,13 +4010,6 @@
 "sampleRate": 48000,
 "status": "ok",
 "titles": false
-},
-"https://a13.asurahosting.com/listen/radio_bizonio_2/radio.mp3": {
-"error": "https://a13.asurahosting.com/listen/radio_bizonio_2/radio.mp3",
-"failures": 4,
-"lastCheck": "2026-12-16",
-"lastOk": null,
-"status": "http_404"
 },
 "https://ams-pioneer02.dedicateware.com:1185/stream": {
 "bitrate": 320,
@@ -7578,5 +7554,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-17"
+"updated": "2026-12-18"
 }
