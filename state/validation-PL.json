@@ -124,6 +124,7 @@
 "194.29.137.152": "",
 "194.9.62.212": "",
 "194.92.50.41": "",
+"195.117.36.93": "AS5617",
 "195.150.20.242": "AS8323",
 "195.150.20.243": "",
 "195.150.20.244": "",
@@ -195,6 +196,7 @@
 "31.192.216.8": "AS56682",
 "37.187.133.93": "",
 "37.27.12.80": "",
+"38.45.81.50": "AS35592",
 "38.49.214.166": "",
 "40.160.13.241": "",
 "40.160.27.220": "AS16276",
@@ -10646,6 +10648,40 @@
 "status": "ok",
 "titles": true
 },
+"http://technikum.mooo.com:4534/listen": {
+"bitrate": 88,
+"channels": 2,
+"codec": "vorbis",
+"failures": 0,
+"finalUrl": "http://technikum.mooo.com:4534/listen",
+"hls": false,
+"https": false,
+"icy": false,
+"lastCheck": "2026-12-19",
+"lastOk": "2026-12-19",
+"network": "AS5617",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
+"http://technikum.mooo.com:4534/listen.m3u": {
+"bitrate": 88,
+"channels": 2,
+"codec": "vorbis",
+"failures": 0,
+"finalUrl": "http://technikum.mooo.com:4534/listen",
+"hls": false,
+"https": false,
+"icy": false,
+"lastCheck": "2026-12-19",
+"lastOk": "2026-12-19",
+"network": "AS5617",
+"playlist": 1,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "http://uksoutha.streaming.broadcast.radio:15190/zameknadaje": {
 "bitrate": 128,
 "channels": 2,
@@ -16787,6 +16823,23 @@
 "status": "ok",
 "titles": true
 },
+"https://s33.myradiostream.com:19474/listen.mp3": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://s33.myradiostream.com:19474/listen.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-19",
+"lastOk": "2026-12-19",
+"network": "AS35592",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://s4.awiro.xyz/stream": {
 "error": "https://s4.awiro.xyz/stream",
 "failures": 5,
@@ -20322,5 +20375,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-18"
+"updated": "2026-12-19"
 }

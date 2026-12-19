@@ -4,6 +4,6 @@ stations: 789
   with logo: 460
   primary source https: 606
   with category: 587
-  with region: 253
+  with region: 251
 pipeline: drafts=828, dropped_blocklist=5, dropped_no_working_source=39, rb_entries=930
-validation: ok=4
+validation: 
