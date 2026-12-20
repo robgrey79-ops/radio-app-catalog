@@ -5257,17 +5257,17 @@
 "status": "ok",
 "titles": false
 },
-"https://mpc.my-control-panel.eu:8002/stream;": {
+"https://mpc.my-control-panel.eu:8002/stream": {
 "bitrate": 129,
 "channels": 2,
 "codec": "aac",
 "failures": 0,
-"finalUrl": "https://mpc.my-control-panel.eu:8002/stream;",
+"finalUrl": "https://mpc.my-control-panel.eu:8002/stream",
 "hls": false,
 "https": true,
 "icy": true,
-"lastCheck": "2026-12-14",
-"lastOk": "2026-12-14",
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
 "network": "AS12876",
 "playlist": 0,
 "sampleRate": 44100,
@@ -7554,5 +7554,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-19"
+"updated": "2026-12-20"
 }

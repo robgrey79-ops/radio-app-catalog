@@ -395,6 +395,11 @@
 "ok": false,
 "reason": "not_https"
 },
+"http://radio.rozaniec.info/resources/favicon.ico": {
+"lastCheck": "2026-12-20",
+"ok": false,
+"reason": "not_https"
+},
 "http://radioakord.cba.pl///templates/dd_wildlion_37/favicon.ico": {
 "lastCheck": "2026-12-14",
 "ok": false,
@@ -2929,23 +2934,6 @@
 "status": "ok",
 "titles": false
 },
-"http://18093.live.streamtheworld.com/SAM02AAC364_SC": {
-"bitrate": 64,
-"channels": 2,
-"codec": "aac",
-"failures": 0,
-"finalUrl": "http://18093.live.streamtheworld.com/SAM02AAC364_SC",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-15",
-"lastOk": "2026-12-15",
-"network": "AS13360",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": true
-},
 "http://193.0.98.66:8002/listen.pls": {
 "bitrate": 64,
 "channels": 1,
@@ -4148,6 +4136,23 @@
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
 "network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"http://29327.live.streamtheworld.com/SAM02AAC364_SC": {
+"bitrate": 64,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "http://29327.live.streamtheworld.com/SAM02AAC364_SC",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
+"network": "AS13360",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -6924,6 +6929,23 @@
 "status": "ok",
 "titles": true
 },
+"http://plus-gdansk-01.eurozet.pl:8500/": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://pl03.cdn.eurozet.pl/plu-gdn.mp3?redirected=03",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "http://plus-warszawa-01.eurozet.pl:8500/listen.pls": {
 "bitrate": 128,
 "channels": 2,
@@ -7214,6 +7236,23 @@
 "icy": true,
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
+"network": null,
+"playlist": 1,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"http://radio2.rozaniec.info:5696/listen.pls?sid=1": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://radio2.rozaniec.info:5696/stream",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
 "network": null,
 "playlist": 1,
 "sampleRate": 44100,
@@ -11243,6 +11282,23 @@
 "status": "ok",
 "titles": true
 },
+"http://zet-net-01.cdn.eurozet.pl:8400/": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "http://zt04.cdn.eurozet.pl/zet-old.mp3?redirected=04",
+"hls": false,
+"https": false,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "http://zetkid-01.cdn.eurozet.pl:8434/listen.pls": {
 "bitrate": 128,
 "channels": 2,
@@ -13346,23 +13402,6 @@
 "lastCheck": "2026-12-16",
 "lastOk": "2026-12-16",
 "network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
-"https://pl.cdn.eurozet.pl/plu-gdn.mp3": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://pl04.cdn.eurozet.pl/plu-gdn.mp3?redirected=04",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-18",
-"lastOk": "2026-12-18",
-"network": null,
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -20375,5 +20414,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-19"
+"updated": "2026-12-20"
 }

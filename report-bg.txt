@@ -6,4 +6,4 @@ stations: 259
   with category: 177
   with region: 91
 pipeline: drafts=272, dropped_broken_name=9, dropped_no_working_source=13, rb_entries=383
-validation: 
+validation: ok=1

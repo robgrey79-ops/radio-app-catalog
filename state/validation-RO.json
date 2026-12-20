@@ -1,5 +1,6 @@
 {
 "asn": {
+"104.21.23.55": "AS13335",
 "104.21.37.33": "",
 "104.21.50.166": "",
 "104.21.55.116": "",
@@ -238,6 +239,7 @@
 "80.96.127.44": "AS9050",
 "80.96.196.53": "AS197432",
 "80.97.88.222": "",
+"81.181.113.222": "AS215362",
 "81.181.129.165": "",
 "81.196.0.126": "",
 "81.196.110.98": "AS8708",
@@ -1077,6 +1079,13 @@
 "reason": "too_small",
 "w": 280
 },
+"https://crimamusic.com/og.jpg": {
+"format": "jpeg",
+"h": 630,
+"lastCheck": "2026-12-20",
+"ok": true,
+"w": 1200
+},
 "https://darkedge.ro/favicon.ico": {
 "format": "ico",
 "h": 16,
@@ -1229,6 +1238,13 @@
 "ok": false,
 "reason": "too_small",
 "w": 179
+},
+"https://fulgerhost.ro/modules/addons/adminpanel/assets/media/fh.png": {
+"format": "png",
+"h": 1000,
+"lastCheck": "2026-12-20",
+"ok": true,
+"w": 1000
 },
 "https://fyplus.ro/fy-radio-logo.png": {
 "format": "png",
@@ -14042,6 +14058,23 @@
 "status": "ok",
 "titles": false
 },
+"https://radio.crimamusic.com/stream": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.crimamusic.com/stream",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
+"network": "AS13335",
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": true
+},
 "https://radio.duxradio.ro/8002/stream": {
 "bitrate": 320,
 "channels": 2,
@@ -14071,6 +14104,23 @@
 "lastCheck": "2026-12-14",
 "lastOk": "2026-12-14",
 "network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://radio.fulgerhost.ro/listen/radio-fulger-fm/radio.mp3": {
+"bitrate": 320,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.fulgerhost.ro/listen/radio-fulger-fm/radio.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-20",
+"lastOk": "2026-12-20",
+"network": "AS215362",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -19877,5 +19927,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-19"
+"updated": "2026-12-20"
 }
