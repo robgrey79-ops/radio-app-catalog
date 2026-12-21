@@ -11307,23 +11307,6 @@
 "status": "ok",
 "titles": true
 },
-"http://zet-net-01.cdn.eurozet.pl:8400/": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "http://zt04.cdn.eurozet.pl/zet-old.mp3?redirected=04",
-"hls": false,
-"https": false,
-"icy": true,
-"lastCheck": "2026-12-21",
-"lastOk": "2026-12-21",
-"network": null,
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
 "http://zetkid-01.cdn.eurozet.pl:8434/listen.pls": {
 "bitrate": 128,
 "channels": 2,
