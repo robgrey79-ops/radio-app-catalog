@@ -1,9 +1,9 @@
-stations: 826
+stations: 827
   with >1 source: 146
   with sources in >1 network: 72
-  with logo: 222
-  primary source https: 466
+  with logo: 223
+  primary source https: 467
   with category: 496
   with region: 405
-pipeline: drafts=838, dropped_blocklist=10, dropped_ephemeral_url=2, dropped_no_working_source=12, rb_entries=1042
-validation: header_timeout=1, http_403=1, http_503=1, ok=4, silent=1
+pipeline: drafts=839, dropped_blocklist=10, dropped_ephemeral_url=2, dropped_no_working_source=12, rb_entries=1044
+validation: header_timeout=1, http_503=1, ok=6, silent=1
