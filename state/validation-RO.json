@@ -1333,6 +1333,13 @@
 "ok": true,
 "w": 555
 },
+"https://i.postimg.cc/jSjZ4r3y/RED-RADIO-2200x2200.png": {
+"format": "png",
+"h": 800,
+"lastCheck": "2026-12-25",
+"ok": true,
+"w": 800
+},
 "https://i0.wp.com/foter.ro/wp-content/uploads/2015/02/28889_siculus.jpg?w=750&ssl=1": {
 "lastCheck": "2026-12-21",
 "ok": false,
@@ -13991,6 +13998,23 @@
 "status": "ok",
 "titles": true
 },
+"https://r2.mediastreaming.ro/listen/red_link/radio.mp3": {
+"bitrate": 192,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://r2.mediastreaming.ro/listen/red_link/radio.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-25",
+"lastOk": "2026-12-25",
+"network": "AS52023",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
 "https://r2.mediastreaming.ro/listen/rph/radio.mp3": {
 "bitrate": 320,
 "channels": 2,
@@ -20012,5 +20036,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-24"
+"updated": "2026-12-25"
 }

@@ -6732,8 +6732,8 @@
 },
 "https://radiozender.mpbnetwerken.nl/radionostalgia.mp3": {
 "error": "radiozender.mpbnetwerken.nl",
-"failures": 1,
-"lastCheck": "2026-12-24",
+"failures": 2,
+"lastCheck": "2026-12-25",
 "lastOk": null,
 "status": "header_timeout"
 },
@@ -7606,5 +7606,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-24"
+"updated": "2026-12-25"
 }

@@ -6,4 +6,4 @@ stations: 827
   with category: 496
   with region: 405
 pipeline: drafts=839, dropped_blocklist=10, dropped_ephemeral_url=2, dropped_no_working_source=12, rb_entries=1044
-validation: header_timeout=1, http_503=1, ok=6, silent=1
+validation: 
