@@ -1,9 +1,9 @@
-stations: 788
+stations: 789
   with >1 source: 73
   with sources in >1 network: 13
-  with logo: 465
-  primary source https: 604
-  with category: 586
+  with logo: 466
+  primary source https: 605
+  with category: 587
   with region: 253
-pipeline: drafts=831, dropped_blocklist=5, dropped_no_working_source=43, rb_entries=935
+pipeline: drafts=832, dropped_blocklist=5, dropped_no_working_source=43, rb_entries=936
 validation: ok=1

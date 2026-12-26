@@ -349,6 +349,7 @@
 "91.98.128.123": "",
 "92.5.17.34": "",
 "92.5.48.174": "",
+"92.6.164.131": "AS31898",
 "93.105.91.157": "",
 "93.179.196.89": "",
 "93.95.113.139": "",
@@ -1654,6 +1655,13 @@
 "ok": true,
 "w": 1024
 },
+"https://radio.zlot07zglossie.pl/assets/tile07.png": {
+"format": "png",
+"h": 192,
+"lastCheck": "2026-12-26",
+"ok": true,
+"w": 192
+},
 "https://radio357.pl/wp-content/uploads/2022/04/c5399c0d-1b8e-43d5-b23b-e5cef1857856.png": {
 "format": "png",
 "h": 963,
@@ -2703,10 +2711,12 @@
 "reason": "unsupported_format",
 "w": 16
 },
-"https://www.radiostanislawow.org/logo.png": {
-"lastCheck": "2026-12-21",
-"ok": false,
-"reason": "HTTPError"
+"https://www.radiostanislawow.org/wp-content/uploads/2026/10/cropped-favicon.jpg": {
+"format": "jpeg",
+"h": 512,
+"lastCheck": "2026-12-26",
+"ok": true,
+"w": 512
 },
 "https://www.radiounderground.org/Grafika/title.png": {
 "format": "png",
@@ -5687,17 +5697,17 @@
 "status": "ok",
 "titles": true
 },
-"http://an.cdn.eurozet.pl/ANTMAK.mp3": {
+"http://an04.cdn.eurozet.pl/ANTMAK.mp3?redirected=04": {
 "bitrate": 128,
 "channels": 2,
 "codec": "mp3",
 "failures": 0,
-"finalUrl": "http://an06.cdn.eurozet.pl/ANTMAK.mp3?redirected=06",
+"finalUrl": "http://an04.cdn.eurozet.pl/ANTMAK.mp3?redirected=04",
 "hls": false,
 "https": false,
 "icy": true,
-"lastCheck": "2026-12-21",
-"lastOk": "2026-12-21",
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
 "network": null,
 "playlist": 0,
 "sampleRate": 44100,
@@ -6978,6 +6988,23 @@
 "sampleRate": 48000,
 "status": "ok",
 "titles": true
+},
+"http://plus-gdansk-01.eurozet.pl:8500/": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://pl05.cdn.eurozet.pl/plu-gdn.mp3?redirected=05",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
+"network": "AS16276",
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
 },
 "http://plus-warszawa-01.eurozet.pl:8500/listen.pls": {
 "bitrate": 128,
@@ -12437,6 +12464,23 @@
 "status": "ok",
 "titles": false
 },
+"https://ic1.smcdn.pl/2120-1.mp3": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://ic1.smcdn.pl/2120-1.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
+"network": null,
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": false
+},
 "https://ic1.smcdn.pl/2160-1.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -13474,23 +13518,6 @@
 "status": "ok",
 "titles": false
 },
-"https://pl.cdn.eurozet.pl/plu-gdn.mp3": {
-"bitrate": 128,
-"channels": 2,
-"codec": "mp3",
-"failures": 0,
-"finalUrl": "https://pl05.cdn.eurozet.pl/plu-gdn.mp3?redirected=05",
-"hls": false,
-"https": true,
-"icy": true,
-"lastCheck": "2026-12-24",
-"lastOk": "2026-12-24",
-"network": "AS16276",
-"playlist": 0,
-"sampleRate": 44100,
-"status": "ok",
-"titles": false
-},
 "https://pl.cdn.eurozet.pl/plu-waw.mp3": {
 "bitrate": 128,
 "channels": 2,
@@ -14071,6 +14098,23 @@
 "lastCheck": "2026-12-21",
 "lastOk": "2026-12-21",
 "network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": true
+},
+"https://radio.zlot07zglossie.pl/stream/radio-07.mp3": {
+"bitrate": 128,
+"channels": 1,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://radio.zlot07zglossie.pl/stream/radio-07.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
+"network": "AS31898",
 "playlist": 0,
 "sampleRate": 44100,
 "status": "ok",
@@ -15418,6 +15462,23 @@
 "sampleRate": 44100,
 "status": "ok",
 "titles": true
+},
+"https://rs6-krk2.rmfstream.pl/rmf_maxxx_gda": {
+"bitrate": 128,
+"channels": 2,
+"codec": "mp3",
+"failures": 0,
+"finalUrl": "https://rs6-krk2.rmfstream.pl/rmf_maxxx_gda",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
 },
 "https://rs6-krk2.rmfstream.pl/rmf_maxxx_kie": {
 "bitrate": 128,
@@ -20603,5 +20664,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-25"
+"updated": "2026-12-26"
 }

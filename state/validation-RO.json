@@ -1659,6 +1659,13 @@
 "ok": true,
 "w": 512
 },
+"https://p-cache.s3.cloudworks.ro/soundis-ro/cache/0/0/0/streams/2024/10/07/homepage-logo-kiss-kiss-in-the-mix_94b7f11d6931b7eebea03acb1b96c25c.png": {
+"format": "png",
+"h": 512,
+"lastCheck": "2026-12-26",
+"ok": true,
+"w": 512
+},
 "https://pescobar.radio/wp-content/uploads/2025/04/logo_pescobar_radio_blue_background@512x.png": {
 "format": "png",
 "h": 296,
@@ -11471,6 +11478,23 @@
 "status": "ok",
 "titles": true
 },
+"https://live.kissfm.ro/kkm.radio": {
+"bitrate": 80,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://live.kissfm.ro/kkm.radio",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
+"network": null,
+"playlist": 0,
+"sampleRate": 44100,
+"status": "ok",
+"titles": false
+},
 "https://live.kissfm.ro/magic.gold.hits": {
 "bitrate": 80,
 "channels": 2,
@@ -20036,5 +20060,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-25"
+"updated": "2026-12-26"
 }

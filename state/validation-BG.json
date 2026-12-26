@@ -6730,13 +6730,6 @@
 "lastOk": null,
 "status": "tls_cert"
 },
-"https://radiozender.mpbnetwerken.nl/radionostalgia.mp3": {
-"error": "radiozender.mpbnetwerken.nl",
-"failures": 2,
-"lastCheck": "2026-12-25",
-"lastOk": null,
-"status": "header_timeout"
-},
 "https://radyo.yayin.com.tr:4474/stream": {
 "bitrate": 128,
 "channels": 2,
@@ -6833,6 +6826,23 @@
 "icy": true,
 "lastCheck": "2026-12-21",
 "lastOk": "2026-12-21",
+"network": "AS201814",
+"playlist": 0,
+"sampleRate": 48000,
+"status": "ok",
+"titles": true
+},
+"https://sc.mpbnl.nl/radionostalgia.mp3": {
+"bitrate": 384,
+"channels": 2,
+"codec": "aac",
+"failures": 0,
+"finalUrl": "https://sc.mpbnl.nl/radionostalgia.mp3",
+"hls": false,
+"https": true,
+"icy": true,
+"lastCheck": "2026-12-26",
+"lastOk": "2026-12-26",
 "network": "AS201814",
 "playlist": 0,
 "sampleRate": 48000,
@@ -7606,5 +7616,5 @@
 "titles": true
 }
 },
-"updated": "2026-12-25"
+"updated": "2026-12-26"
 }
